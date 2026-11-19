@@ -1,12 +1,5 @@
 {
   "_help": "Set tmdb_id to the number in a TMDB film URL (themoviedb.org/movie/<number>) to force that match, or 0 if TMDB has no such film. Leave null to keep automatic matching. Suggestions are guesses: check them.",
-  "A Talent for Murder Unlimited Screening": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.cineworld.co.uk/films/1000053865-a-talent-for-murder-unlimited-screening",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=A%20Talent%20for%20Murder%20Unlimited%20Screening",
-    "suggestions": []
-  },
   "Andre Rieu 2026 Christmas Concert: Let it Snow": {
     "tmdb_id": null,
     "note": "Looks like a live/event screening, so probably no TMDB film",
@@ -21,14 +14,15 @@
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=Andrew%20Lloyd%20Webber%E2%80%99s%20Starlight%20Express",
     "suggestions": []
   },
-  "Autumn Light: Creative Photography": {
+  "Blockhead + Microbudget Feature Workshop": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://lewesdepot.org/film/autumn-light-creative-photography",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Autumn%20Light%3A%20Creative%20Photography",
+    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018769/blockhead-microbudget-feature-workshop",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Blockhead%20%2B%20Microbudget%20Feature%20Workshop",
     "suggestions": [
-      "399762 = The Light of Autumn (1973) https://www.themoviedb.org/movie/399762",
-      "407390 = Autumn Lights (2016) https://www.themoviedb.org/movie/407390"
+      "1213765 = Blockhead (2010) https://www.themoviedb.org/movie/1213765",
+      "1497128 = Blockhead (2025) https://www.themoviedb.org/movie/1497128",
+      "496291 = Blockhead (2017) https://www.themoviedb.org/movie/496291"
     ]
   },
   "Book Club: Elif Shafak In Conversation - Broadcast": {
@@ -62,6 +56,31 @@
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=Chicken%20Shop%20Date%3A%20The%20Final%20Series",
     "suggestions": []
   },
+  "Doctor Who Day: The Satan Pit": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://www.cineworld.co.uk/films/1000050938-doctor-who-day-the-satan-pit",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Doctor%20Who%20Day%3A%20The%20Satan%20Pit",
+    "suggestions": [
+      "313106 = Doctor Who: The Day of the Doctor (2013) https://www.themoviedb.org/movie/313106",
+      "437679 = Doctor Who: Day of the Daleks (1972) https://www.themoviedb.org/movie/437679",
+      "421150 = Doctor Who: The Last Day (2013) https://www.themoviedb.org/movie/421150",
+      "1770183 = Doctor Who: The Satan Pit (2026) https://www.themoviedb.org/movie/1770183"
+    ]
+  },
+  "Dog-Friendly Screening: Dune: Part Three": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018925/dog-friendly-screening-dune-part-three",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Dog-Friendly%20Screening%3A%20Dune%3A%20Part%20Three",
+    "suggestions": [
+      "438631 = Dune (2021) https://www.themoviedb.org/movie/438631",
+      "693134 = Dune: Part Two (2024) https://www.themoviedb.org/movie/693134",
+      "1170608 = Dune: Part Three (2026) https://www.themoviedb.org/movie/1170608",
+      "1799112 = Bohurupi: Part Three (2028) https://www.themoviedb.org/movie/1799112",
+      "1260210 = Aadu 3 Part 1 (2026) https://www.themoviedb.org/movie/1260210"
+    ]
+  },
   "Dog-Friendly Screening: You Can See Everything": {
     "tmdb_id": null,
     "note": "",
@@ -71,17 +90,30 @@
       "1765072 = You Can See Everything (2026) https://www.themoviedb.org/movie/1765072"
     ]
   },
-  "Dune: Part One": {
+  "Dune: Part One (Re-Release 2026)": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00011079/dune-part-one",
+    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00011079/dune-part-one-re-release-2026",
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=Dune%3A%20Part%20One",
     "suggestions": [
       "656908 = Ramayana: Rise of a Legend (2026) https://www.themoviedb.org/movie/656908",
       "438631 = Dune (2021) https://www.themoviedb.org/movie/438631",
       "693134 = Dune: Part Two (2024) https://www.themoviedb.org/movie/693134",
-      "841 = Dune (1984) https://www.themoviedb.org/movie/841",
+      "1170608 = Dune: Part Three (2026) https://www.themoviedb.org/movie/1170608",
       "1560520 = Batman: Knightfall Part 1: Knightfall (2026) https://www.themoviedb.org/movie/1560520"
+    ]
+  },
+  "Dune: Part Three - The IMAX Experience": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://www.cineworld.co.uk/films/1000050581-dune-part-three-the-imax-experience",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Dune%3A%20Part%20Three%20-%20The%20IMAX%20Experience",
+    "suggestions": [
+      "438631 = Dune (2021) https://www.themoviedb.org/movie/438631",
+      "693134 = Dune: Part Two (2024) https://www.themoviedb.org/movie/693134",
+      "1170608 = Dune: Part Three (2026) https://www.themoviedb.org/movie/1170608",
+      "1799112 = Bohurupi: Part Three (2028) https://www.themoviedb.org/movie/1799112",
+      "1260210 = Aadu 3 Part 1 (2026) https://www.themoviedb.org/movie/1260210"
     ]
   },
   "Festive Fun with Peppa Cinema Experience": {
@@ -98,11 +130,11 @@
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=Festive%20Wines",
     "suggestions": []
   },
-  "George Michael: The Faith Tour": {
+  "GIANT - The Play": {
     "tmdb_id": null,
     "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.odeon.co.uk/films/george-michael-the-faith-tour/HO00009672/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=George%20Michael%3A%20The%20Faith%20Tour",
+    "odeon_link": "https://www.cineworld.co.uk/films/1000046327-giant-the-play",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=GIANT%20-%20The%20Play",
     "suggestions": []
   },
   "GIANT – The Play": {
@@ -117,14 +149,9 @@
     "note": "",
     "odeon_link": "https://www.odeon.co.uk/films/girlguiding-screening-disney-s-hexed/HO00009804/",
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=Girlguiding%20Screening%20-%20Disney%27s%20Hexed",
-    "suggestions": []
-  },
-  "Hadestown: The Musical": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.odeon.co.uk/films/hadestown-the-musical/HO00009329/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Hadestown%3A%20The%20Musical",
-    "suggestions": []
+    "suggestions": [
+      "1538497 = Hexed (2026) https://www.themoviedb.org/movie/1538497"
+    ]
   },
   "Home Alone + Mulled Wine & Festive Cakes": {
     "tmdb_id": null,
@@ -161,26 +188,6 @@
       "43436 = Little Women (1949) https://www.themoviedb.org/movie/43436"
     ]
   },
-  "KNITFLICKS: Yarn": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://lewesdepot.org/film/knitflicks-yarn",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=KNITFLICKS%3A%20Yarn",
-    "suggestions": [
-      "381096 = Yarn (2016) https://www.themoviedb.org/movie/381096",
-      "1772000 = Yarn (????) https://www.themoviedb.org/movie/1772000",
-      "1569809 = A Yarn. (????) https://www.themoviedb.org/movie/1569809"
-    ]
-  },
-  "La Bola Negra + Discussion with writers William Rayfet Hunter and Alexandra Heminsley": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018989/la-bola-negra-discussion-with-writers-william-rayfet-hunter-and-alexandra-heminsley",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=La%20Bola%20Negra%20%2B%20Discussion%20with%20writers%20William%20Rayfet%20Hunter%20and%20Alexandra%20Heminsley",
-    "suggestions": [
-      "1422041 = La Bola Negra (2026) https://www.themoviedb.org/movie/1422041"
-    ]
-  },
   "Met Opera Encore 2026-27: Samson et Dalila": {
     "tmdb_id": null,
     "note": "Looks like a live/event screening, so probably no TMDB film",
@@ -198,7 +205,7 @@
   "National Theatre Live: Golden Boy": {
     "tmdb_id": null,
     "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://lewesdepot.org/film/national-theatre-live-golden-boy",
+    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018461/national-theatre-live-golden-boy",
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=National%20Theatre%20Live%3A%20Golden%20Boy",
     "suggestions": []
   },
@@ -209,30 +216,28 @@
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=We%20Will%20Find%20Happiness",
     "suggestions": []
   },
-  "Prima Facie + panel": {
+  "Pip and Posy: The Cinema Show": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018995/prima-facie-panel",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Prima%20Facie%20%2B%20panel",
+    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00012135/pip-and-posy-the-cinema-show",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Pip%20and%20Posy%3A%20The%20Cinema%20Show",
+    "suggestions": [
+      "1248109 = Pip and Posy and Friends (2024) https://www.themoviedb.org/movie/1248109",
+      "1326372 = The Palest Posy (2024) https://www.themoviedb.org/movie/1326372",
+      "1500283 = Pip and Posy: Sandpit Friends (2025) https://www.themoviedb.org/movie/1500283",
+      "823446 = Millenium - The Cinema Show (2016) https://www.themoviedb.org/movie/823446",
+      "347148 = At the Cinema Show (1912) https://www.themoviedb.org/movie/347148"
+    ]
+  },
+  "Prima Facie + Panel Discussion": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018995/prima-facie-panel-discussion",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Prima%20Facie%20%2B%20Panel%20Discussion",
     "suggestions": [
       "1127282 = Prima Facie (2026) https://www.themoviedb.org/movie/1127282",
       "1089557 = Prima Facie (2022) https://www.themoviedb.org/movie/1089557",
-      "963568 = National Theatre Live: Prima Facie (2022) https://www.themoviedb.org/movie/963568",
-      "1657332 = Panel (2026) https://www.themoviedb.org/movie/1657332",
-      "1509138 = Panel (2025) https://www.themoviedb.org/movie/1509138"
-    ]
-  },
-  "Ramayana (Hindi)": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.odeon.co.uk/films/ramayana-hindi/HO00009710/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Ramayana%20%28Hindi%29",
-    "suggestions": [
-      "656908 = Ramayana: Rise of a Legend (2026) https://www.themoviedb.org/movie/656908",
-      "54892 = Ramayana: The Epic (2010) https://www.themoviedb.org/movie/54892",
-      "84092 = Ramayana: The Legend of Prince Rama (1997) https://www.themoviedb.org/movie/84092",
-      "456570 = Hindi Medium (2017) https://www.themoviedb.org/movie/456570",
-      "1521588 = Film Mish Hindi (????) https://www.themoviedb.org/movie/1521588"
+      "963568 = National Theatre Live: Prima Facie (2022) https://www.themoviedb.org/movie/963568"
     ]
   },
   "RBO Cinema Season 2026-27: The Nutcracker": {
@@ -242,25 +247,11 @@
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=RBO%20Cinema%20Season%202026-27%3A%20The%20Nutcracker",
     "suggestions": []
   },
-  "RBO Encore 2026-27: Carmen": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018058/rbo-encore-2026-27-carmen",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=RBO%20Encore%202026-27%3A%20Carmen",
-    "suggestions": []
-  },
   "RBO Encore 2026-27: The Nutcracker (2025 Encore)": {
     "tmdb_id": null,
     "note": "Looks like a live/event screening, so probably no TMDB film",
     "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018060/rbo-encore-2026-27-the-nutcracker-2025-encore",
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=RBO%20Encore%202026-27%3A%20The%20Nutcracker",
-    "suggestions": []
-  },
-  "RBO: Carmen (Opera)": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://lewesdepot.org/film/rbo-carmen-opera",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=RBO%3A%20Carmen%20%28Opera%29",
     "suggestions": []
   },
   "RBO: The Nutcracker (Ballet)": {
@@ -279,19 +270,6 @@
       "284 = The Apartment (1960) https://www.themoviedb.org/movie/284",
       "12531 = The Apartment (1996) https://www.themoviedb.org/movie/12531",
       "1341374 = The Apartment (2024) https://www.themoviedb.org/movie/1341374"
-    ]
-  },
-  "Relaxed:Shaun the Sheep: The Beast of Mossy Bottom": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018932/relaxed-shaun-the-sheep-the-beast-of-mossy-bottom",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Relaxed%3AShaun%20the%20Sheep%3A%20The%20Beast%20of%20Mossy%20Bottom",
-    "suggestions": [
-      "266502 = The Relaxed Wife (1957) https://www.themoviedb.org/movie/266502",
-      "1092557 = The Salaryman's Carefree Life: What a Relaxed Job This Is! (1962) https://www.themoviedb.org/movie/1092557",
-      "1477104 = Shaun the Sheep: The Beast of Mossy Bottom (2026) https://www.themoviedb.org/movie/1477104",
-      "263109 = Shaun the Sheep Movie (2015) https://www.themoviedb.org/movie/263109",
-      "422803 = A Shaun the Sheep Movie: Farmageddon (2019) https://www.themoviedb.org/movie/422803"
     ]
   },
   "Roots & Resilience: Stories of Land, Food, and Change": {
@@ -315,6 +293,19 @@
     "suggestions": [
       "1374297 = Red Hot Chili Peppers live at Estadio River Plate, Buenos Aires, Argentina November 24, 2023 (2023) https://www.themoviedb.org/movie/1374297",
       "1628492 = Fort Plain, NY // November 24th, 2024 (????) https://www.themoviedb.org/movie/1628492"
+    ]
+  },
+  "See It First – Dune: Part Three": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://lewesdepot.org/film/see-it-first-dune-part-three",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=See%20It%20First%20%E2%80%93%20Dune%3A%20Part%20Three",
+    "suggestions": [
+      "438631 = Dune (2021) https://www.themoviedb.org/movie/438631",
+      "693134 = Dune: Part Two (2024) https://www.themoviedb.org/movie/693134",
+      "1170608 = Dune: Part Three (2026) https://www.themoviedb.org/movie/1170608",
+      "1799112 = Bohurupi: Part Three (2028) https://www.themoviedb.org/movie/1799112",
+      "1260210 = Aadu 3 Part 1 (2026) https://www.themoviedb.org/movie/1260210"
     ]
   },
   "Sensory Friendly Cinema – Interactive family cinema screenings": {
@@ -353,12 +344,14 @@
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=The%20Lord%20of%20the%20Rings%20Trilogy%3A%20Extended%20Editions",
     "suggestions": []
   },
-  "The Renowned Billy Waters": {
+  "The Muppet Christmas Carol + Mulled Wine & Festive Cakes": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://lewesdepot.org/film/the-renowned-billy-waters",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=The%20Renowned%20Billy%20Waters",
-    "suggestions": []
+    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00017245/the-muppet-christmas-carol-mulled-wine-festive-cakes",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=The%20Muppet%20Christmas%20Carol%20%2B%20Mulled%20Wine%20%26%20Festive%20Cakes",
+    "suggestions": [
+      "10437 = The Muppet Christmas Carol (1992) https://www.themoviedb.org/movie/10437"
+    ]
   },
   "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG": {
     "tmdb_id": null,
@@ -372,25 +365,18 @@
       "13675 = Frosty the Snowman (1969) https://www.themoviedb.org/movie/13675"
     ]
   },
-  "The Trip to the Northern Lights: Special Preview and Broadcast Q&A": {
+  "The Trip to the Northern Lights: Special Preview + Broadcast Q&A": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018962/the-trip-to-the-northern-lights-special-preview-and-broadcast-q-a",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=The%20Trip%20to%20the%20Northern%20Lights%3A%20Special%20Preview%20and%20Broadcast%20Q%26A",
+    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018962/the-trip-to-the-northern-lights-special-preview-broadcast-q-a",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=The%20Trip%20to%20the%20Northern%20Lights%3A%20Special%20Preview%20%2B%20Broadcast%20Q%26A",
     "suggestions": [
+      "1799716 = The Trip to the Northern Lights (2026) https://www.themoviedb.org/movie/1799716",
       "1799990 = The Trip to The Northern Lights (London Film Festival Presentation) (2026) https://www.themoviedb.org/movie/1799990",
-      "1799716 = The Trip to the Northern Lights (????) https://www.themoviedb.org/movie/1799716",
       "626065 = Garage Sale Mysteries Preview Special (2018) https://www.themoviedb.org/movie/626065",
       "660751 = 2020 Winterfest Preview Special (2019) https://www.themoviedb.org/movie/660751",
       "660473 = 2019 Winterfest Preview Special (2018) https://www.themoviedb.org/movie/660473"
     ]
-  },
-  "Tours of the Duke of York's": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00014888/tours-of-the-duke-of-york-s",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Tours%20of%20the%20Duke%20of%20York%27s",
-    "suggestions": []
   },
   "UKJFF 2026: British-Jewish Life on Film: Brighton + Q&A": {
     "tmdb_id": null,
@@ -448,6 +434,19 @@
       "26449 = Sex and the Teenage Mind (2002) https://www.themoviedb.org/movie/26449",
       "991321 = 35MM (2022) https://www.themoviedb.org/movie/991321",
       "1729816 = Sinopsis Filem 35mm (2022) https://www.themoviedb.org/movie/1729816"
+    ]
+  },
+  "Dune: Part One": {
+    "tmdb_id": 438631,
+    "note": "",
+    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00011079/dune-part-one",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Dune%3A%20Part%20One",
+    "suggestions": [
+      "656908 = Ramayana: Rise of a Legend (2026) https://www.themoviedb.org/movie/656908",
+      "438631 = Dune (2021) https://www.themoviedb.org/movie/438631",
+      "693134 = Dune: Part Two (2024) https://www.themoviedb.org/movie/693134",
+      "841 = Dune (1984) https://www.themoviedb.org/movie/841",
+      "1560520 = Batman: Knightfall Part 1: Knightfall (2026) https://www.themoviedb.org/movie/1560520"
     ]
   },
   "Ken Russell's The Devils": {
