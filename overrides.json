@@ -1,27 +1,12 @@
 {
   "_help": "Set tmdb_id to the number in a TMDB film URL (themoviedb.org/movie/<number>) to force that match, or 0 if TMDB has no such film. Leave null to keep automatic matching. Suggestions are guesses: check them.",
-  "Andre Rieu 2026 Christmas Concert: Let it Snow": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.odeon.co.uk/films/andre-rieu-2026-christmas-concert-let-it-snow/HO00009249/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Andre%20Rieu%202026%20Christmas%20Concert%3A%20Let%20it%20Snow",
-    "suggestions": []
-  },
-  "André Rieu's 2026 Christmas Concert: Let It Snow!": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.cineworld.co.uk/films/1000042502-andr-rieu-s-2026-christmas-concert-let-it-snow",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Andr%C3%A9%20Rieu%27s%202026%20Christmas%20Concert%3A%20Let%20It%20Snow%21",
-    "suggestions": []
-  },
-  "Autumn Light: Creative Photography": {
+  "Andrew Lloyd Webber’s Starlight Express": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://lewesdepot.org/film/autumn-light-creative-photography",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Autumn%20Light%3A%20Creative%20Photography",
+    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018887/andrew-lloyd-webbers-starlight-express",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Andrew%20Lloyd%20Webber%E2%80%99s%20Starlight%20Express",
     "suggestions": [
-      "399762 = The Light of Autumn (1973) https://www.themoviedb.org/movie/399762",
-      "407390 = Autumn Lights (2016) https://www.themoviedb.org/movie/407390"
+      "1748001 = Andrew Lloyd Webber's Starlight Express: Live On-Stage (2026) https://www.themoviedb.org/movie/1748001"
     ]
   },
   "Book Club: Impossible Creatures with Katherine Rundell": {
@@ -73,15 +58,6 @@
       "1260210 = Aadu 3 Part 1 (2026) https://www.themoviedb.org/movie/1260210"
     ]
   },
-  "Dog-Friendly Screening: You Can See Everything": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018944/dog-friendly-screening-you-can-see-everything",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Dog-Friendly%20Screening%3A%20You%20Can%20See%20Everything",
-    "suggestions": [
-      "1765072 = You Can See Everything (2026) https://www.themoviedb.org/movie/1765072"
-    ]
-  },
   "Dune: Part One (Re-Release 2026)": {
     "tmdb_id": null,
     "note": "",
@@ -95,19 +71,6 @@
       "1560520 = Batman: Knightfall Part 1: Knightfall (2026) https://www.themoviedb.org/movie/1560520"
     ]
   },
-  "Dune: Part Three - The IMAX Experience": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.cineworld.co.uk/films/1000050581-dune-part-three-the-imax-experience",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Dune%3A%20Part%20Three%20-%20The%20IMAX%20Experience",
-    "suggestions": [
-      "438631 = Dune (2021) https://www.themoviedb.org/movie/438631",
-      "693134 = Dune: Part Two (2024) https://www.themoviedb.org/movie/693134",
-      "1170608 = Dune: Part Three (2026) https://www.themoviedb.org/movie/1170608",
-      "1799112 = Bohurupi: Part Three (2028) https://www.themoviedb.org/movie/1799112",
-      "1260210 = Aadu 3 Part 1 (2026) https://www.themoviedb.org/movie/1260210"
-    ]
-  },
   "Festive Fun with Peppa Cinema Experience": {
     "tmdb_id": null,
     "note": "Looks like a live/event screening, so probably no TMDB film",
@@ -115,37 +78,12 @@
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=Festive%20Fun%20with%20Peppa%20Cinema%20Experience",
     "suggestions": []
   },
-  "FFF: Lost Illusions": {
+  "GIANT – The Play": {
     "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://lewesdepot.org/film/fff-lost-illusions",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=FFF%3A%20Lost%20Illusions",
-    "suggestions": [
-      "660000 = Lost Illusions (2021) https://www.themoviedb.org/movie/660000",
-      "412536 = Lost Illusions (1911) https://www.themoviedb.org/movie/412536",
-      "136054 = Lost Illusions (1983) https://www.themoviedb.org/movie/136054"
-    ]
-  },
-  "FFF: Stormy Waters": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://lewesdepot.org/film/fff-stormy-waters",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=FFF%3A%20Stormy%20Waters",
-    "suggestions": [
-      "64897 = Stormy Waters (1941) https://www.themoviedb.org/movie/64897",
-      "1424411 = Stormy Waters (1928) https://www.themoviedb.org/movie/1424411"
-    ]
-  },
-  "FFF: Three Friends": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://lewesdepot.org/film/fff-three-friends",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=FFF%3A%20Three%20Friends",
-    "suggestions": [
-      "1137245 = Three Friends (2024) https://www.themoviedb.org/movie/1137245",
-      "24278 = 3 Friends (2007) https://www.themoviedb.org/movie/24278",
-      "270555 = Three Friends (1958) https://www.themoviedb.org/movie/270555"
-    ]
+    "note": "Looks like a live/event screening, so probably no TMDB film",
+    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018335/giant-the-play",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=GIANT%20%E2%80%93%20The%20Play",
+    "suggestions": []
   },
   "Girlguiding Screening - Hexed": {
     "tmdb_id": null,
@@ -156,6 +94,26 @@
       "1538497 = Hexed (2026) https://www.themoviedb.org/movie/1538497",
       "75686 = Hexed (1993) https://www.themoviedb.org/movie/75686",
       "1549548 = Hexed (2025) https://www.themoviedb.org/movie/1549548"
+    ]
+  },
+  "Godzilla Minus Zero / Minus Color": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://www.odeon.co.uk/films/godzilla-minus-zero-minus-color/HO00009936/",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Godzilla%20Minus%20Zero%20/%20Minus%20Color",
+    "suggestions": [
+      "940721 = Godzilla Minus One (2023) https://www.themoviedb.org/movie/940721",
+      "1381071 = Godzilla Minus Zero (2026) https://www.themoviedb.org/movie/1381071"
+    ]
+  },
+  "Godzilla Minus Zero/Minus Color": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://www.cineworld.co.uk/films/1000056086-godzilla-minus-zero-minus-color",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Godzilla%20Minus%20Zero/Minus%20Color",
+    "suggestions": [
+      "940721 = Godzilla Minus One (2023) https://www.themoviedb.org/movie/940721",
+      "1381071 = Godzilla Minus Zero (2026) https://www.themoviedb.org/movie/1381071"
     ]
   },
   "Home Alone + Mulled Wine & Festive Cakes": {
@@ -180,17 +138,6 @@
       "163188 = It's a Wonderful Life (2007) https://www.themoviedb.org/movie/163188"
     ]
   },
-  "KNITFLICKS: Little Women": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://lewesdepot.org/film/knitflicks-little-women",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=KNITFLICKS%3A%20Little%20Women",
-    "suggestions": [
-      "331482 = Little Women (2019) https://www.themoviedb.org/movie/331482",
-      "9587 = Little Women (1994) https://www.themoviedb.org/movie/9587",
-      "43436 = Little Women (1949) https://www.themoviedb.org/movie/43436"
-    ]
-  },
   "Met Opera Encore 2026-27: Samson et Dalila": {
     "tmdb_id": null,
     "note": "Looks like a live/event screening, so probably no TMDB film",
@@ -198,65 +145,19 @@
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=Met%20Opera%20Encore%202026-27%3A%20Samson%20et%20Dalila",
     "suggestions": []
   },
-  "Met Opera Live 2026-27: Samson et Dalila": {
+  "National Theatre Live: The Misanthrope": {
     "tmdb_id": null,
     "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018026/met-opera-live-2026-27-samson-et-dalila",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Met%20Opera%20Live%202026-27%3A%20Samson%20et%20Dalila",
+    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018166/national-theatre-live-the-misanthrope",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=National%20Theatre%20Live%3A%20The%20Misanthrope",
     "suggestions": []
   },
-  "Music with Movingsounds": {
+  "RBO Cinema Season 2026-27: The Nutcracker": {
     "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://lewesdepot.org/film/music-with-movingsounds",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Music%20with%20Movingsounds",
+    "note": "Looks like a live/event screening, so probably no TMDB film",
+    "odeon_link": "https://www.odeon.co.uk/films/rbo-cinema-season-2026-27-the-nutcracker/HO00008947/",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=RBO%20Cinema%20Season%202026-27%3A%20The%20Nutcracker",
     "suggestions": []
-  },
-  "Mystery Birthday Preview": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00019043/mystery-birthday-preview",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Mystery%20Birthday%20Preview",
-    "suggestions": []
-  },
-  "ODEON Pride Nights - We Will Find Happiness": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.odeon.co.uk/films/odeon-pride-nights-we-will-find-happiness/HO00009397/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=We%20Will%20Find%20Happiness",
-    "suggestions": []
-  },
-  "Paper Tiger - Preview": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00019042/paper-tiger-preview",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Paper%20Tiger%20-%20Preview",
-    "suggestions": [
-      "1381273 = Paper Tiger (2026) https://www.themoviedb.org/movie/1381273",
-      "105240 = Paper Tiger (1975) https://www.themoviedb.org/movie/105240",
-      "750140 = Paper Tiger (2020) https://www.themoviedb.org/movie/750140",
-      "1368918 = Preview (1982) https://www.themoviedb.org/movie/1368918",
-      "1300154 = Preview (2014) https://www.themoviedb.org/movie/1300154"
-    ]
-  },
-  "Poster Sale": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://lewesdepot.org/film/poster-sale",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Poster%20Sale",
-    "suggestions": []
-  },
-  "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.odeon.co.uk/films/raye-this-symphony-may-contain-hope/HO00009889/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=RAYE%3A%20THIS%20SYMPHONY%20MAY%20CONTAIN%20HOPE.",
-    "suggestions": [
-      "1775015 = Sugar Raye (????) https://www.themoviedb.org/movie/1775015",
-      "1726351 = RAYE Live at Montreux Jazz Festival (2026) https://www.themoviedb.org/movie/1726351",
-      "1513771 = RAYE: Live at Lollapalooza Berlin (2025) https://www.themoviedb.org/movie/1513771",
-      "1832527 = THIS SYMPHONY MAY CONTAIN HOPE. (2026) https://www.themoviedb.org/movie/1832527"
-    ]
   },
   "RBO Encore 2026-27: The Nutcracker (2025 Encore)": {
     "tmdb_id": null,
@@ -264,59 +165,6 @@
     "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018060/rbo-encore-2026-27-the-nutcracker-2025-encore",
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=RBO%20Encore%202026-27%3A%20The%20Nutcracker",
     "suggestions": []
-  },
-  "RBO: The Nutcracker (Ballet)": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://lewesdepot.org/film/rbo-the-nutcracker-ballet",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=RBO%3A%20The%20Nutcracker%20%28Ballet%29",
-    "suggestions": []
-  },
-  "Roots & Resilience: Stories of Land, Food, and Change": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018392/roots-resilience-stories-of-land-food-and-change",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Roots%20%26%20Resilience%3A%20Stories%20of%20Land%2C%20Food%2C%20and%20Change",
-    "suggestions": [
-      "30665 = Tap Roots (1948) https://www.themoviedb.org/movie/30665",
-      "1113151 = Roots (1992) https://www.themoviedb.org/movie/1113151",
-      "632248 = Roots (2019) https://www.themoviedb.org/movie/632248",
-      "1407076 = Resilience (????) https://www.themoviedb.org/movie/1407076",
-      "1483648 = Resilience (2025) https://www.themoviedb.org/movie/1483648"
-    ]
-  },
-  "See It First – Dune: Part Three": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://lewesdepot.org/film/see-it-first-dune-part-three",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=See%20It%20First%20%E2%80%93%20Dune%3A%20Part%20Three",
-    "suggestions": [
-      "438631 = Dune (2021) https://www.themoviedb.org/movie/438631",
-      "693134 = Dune: Part Two (2024) https://www.themoviedb.org/movie/693134",
-      "1170608 = Dune: Part Three (2026) https://www.themoviedb.org/movie/1170608",
-      "1799112 = Bohurupi: Part Three (2028) https://www.themoviedb.org/movie/1799112",
-      "1260210 = Aadu 3 Part 1 (2026) https://www.themoviedb.org/movie/1260210"
-    ]
-  },
-  "Sensory Friendly Cinema – Interactive family cinema screenings": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://lewesdepot.org/film/sensory-friendly-cinema-interactive-family-cinema-screenings",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Sensory%20Friendly%20Cinema%20%E2%80%93%20Interactive%20family%20cinema%20screenings",
-    "suggestions": []
-  },
-  "Spider-Man: \"Brand New\" Brand New Day": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.cineworld.co.uk/films/1000055612-spider-man-brand-new-brand-new-day",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Spider-Man%3A%20%22Brand%20New%22%20Brand%20New%20Day",
-    "suggestions": [
-      "969681 = Spider-Man: Brand New Day (2026) https://www.themoviedb.org/movie/969681",
-      "557 = Spider-Man (2002) https://www.themoviedb.org/movie/557",
-      "315635 = Spider-Man: Homecoming (2017) https://www.themoviedb.org/movie/315635",
-      "440275 = Brand New Day (1987) https://www.themoviedb.org/movie/440275",
-      "934539 = Brand New Day (????) https://www.themoviedb.org/movie/934539"
-    ]
   },
   "Spider-Man: 'Brand New' Brand New Day": {
     "tmdb_id": null,
@@ -379,32 +227,6 @@
       "372343 = The Snowman (2017) https://www.themoviedb.org/movie/372343",
       "13396 = The Snowman (1982) https://www.themoviedb.org/movie/13396",
       "13675 = Frosty the Snowman (1969) https://www.themoviedb.org/movie/13675"
-    ]
-  },
-  "Tours of the Duke of York's": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00014888/tours-of-the-duke-of-york-s",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Tours%20of%20the%20Duke%20of%20York%27s",
-    "suggestions": []
-  },
-  "We're Going on a Bear Hunt + The Tiger Who Came To Tea": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018618/we-re-going-on-a-bear-hunt-the-tiger-who-came-to-tea",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=We%27re%20Going%20on%20a%20Bear%20Hunt%20%2B%20The%20Tiger%20Who%20Came%20To%20Tea",
-    "suggestions": [
-      "431591 = We're Going on a Bear Hunt (2016) https://www.themoviedb.org/movie/431591",
-      "644120 = The Tiger Who Came to Tea (2022) https://www.themoviedb.org/movie/644120"
-    ]
-  },
-  "We, The Hated + Q+A": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018823/we-the-hated-q-a",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=We%2C%20The%20Hated%20%2B%20Q%2BA",
-    "suggestions": [
-      "1684408 = We, the Hated (2026) https://www.themoviedb.org/movie/1684408"
     ]
   },
   "CBeebies Panto 2026: Treasure Island": {
