@@ -1,29 +1,23 @@
 {
   "_help": "Set tmdb_id to the number in a TMDB film URL (themoviedb.org/movie/<number>) to force that match, or 0 if TMDB has no such film. Leave null to keep automatic matching. Suggestions are guesses: check them.",
-  "Andrew Lloyd Webber’s Starlight Express": {
+  "Aardman shorts #1": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018887/andrew-lloyd-webbers-starlight-express",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Andrew%20Lloyd%20Webber%E2%80%99s%20Starlight%20Express",
-    "suggestions": [
-      "1748001 = Andrew Lloyd Webber's Starlight Express: Live On-Stage (2026) https://www.themoviedb.org/movie/1748001"
-    ]
+    "odeon_link": "https://lewesdepot.org/film/aardman-shorts-1",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Aardman%20shorts%20%231",
+    "suggestions": []
   },
-  "Book Club: Impossible Creatures with Katherine Rundell": {
+  "Aardman shorts #2": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00019005/book-club-impossible-creatures-with-katherine-rundell",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Book%20Club%3A%20Impossible%20Creatures%20with%20Katherine%20Rundell",
-    "suggestions": [
-      "502682 = Book Club (2018) https://www.themoviedb.org/movie/502682",
-      "1365854 = The Book Club Murders (2024) https://www.themoviedb.org/movie/1365854",
-      "1010826 = Killer Book Club (2023) https://www.themoviedb.org/movie/1010826"
-    ]
+    "odeon_link": "https://lewesdepot.org/film/aardman-shorts-2",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Aardman%20shorts%20%232",
+    "suggestions": []
   },
   "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://www.odeon.co.uk/films/bts-world-tour-arirang-in-jakarta-live/HO00009821/",
+    "odeon_link": "https://www.odeon.co.uk/films/bts-world-tour-arirang-in-jakarta-live/HO00009822/",
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=BTS%20WORLD%20TOUR%20%27ARIRANG%27%20IN%20JAKARTA%3A%20LIVE",
     "suggestions": [
       "1820088 = BTS WORLD TOUR 'ARIRANG' In Jakarta (2026) https://www.themoviedb.org/movie/1820088",
@@ -58,74 +52,12 @@
       "1260210 = Aadu 3 Part 1 (2026) https://www.themoviedb.org/movie/1260210"
     ]
   },
-  "Dune: Part One (Re-Release 2026)": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00011079/dune-part-one-re-release-2026",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Dune%3A%20Part%20One",
-    "suggestions": [
-      "656908 = Ramayana: Rise of a Legend (2026) https://www.themoviedb.org/movie/656908",
-      "438631 = Dune (2021) https://www.themoviedb.org/movie/438631",
-      "693134 = Dune: Part Two (2024) https://www.themoviedb.org/movie/693134",
-      "1170608 = Dune: Part Three (2026) https://www.themoviedb.org/movie/1170608",
-      "1560520 = Batman: Knightfall Part 1: Knightfall (2026) https://www.themoviedb.org/movie/1560520"
-    ]
-  },
   "Festive Fun with Peppa Cinema Experience": {
     "tmdb_id": null,
     "note": "Looks like a live/event screening, so probably no TMDB film",
     "odeon_link": "https://www.odeon.co.uk/films/festive-fun-with-peppa-cinema-experience/HO00009601/",
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=Festive%20Fun%20with%20Peppa%20Cinema%20Experience",
     "suggestions": []
-  },
-  "GIANT – The Play": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018335/giant-the-play",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=GIANT%20%E2%80%93%20The%20Play",
-    "suggestions": []
-  },
-  "Girlguiding Screening - Hexed": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.odeon.co.uk/films/girlguiding-screening-hexed/HO00009804/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Girlguiding%20Screening%20-%20Hexed",
-    "suggestions": [
-      "1538497 = Hexed (2026) https://www.themoviedb.org/movie/1538497",
-      "75686 = Hexed (1993) https://www.themoviedb.org/movie/75686",
-      "1549548 = Hexed (2025) https://www.themoviedb.org/movie/1549548"
-    ]
-  },
-  "Godzilla Minus Zero / Minus Color": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.odeon.co.uk/films/godzilla-minus-zero-minus-color/HO00009936/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Godzilla%20Minus%20Zero%20/%20Minus%20Color",
-    "suggestions": [
-      "940721 = Godzilla Minus One (2023) https://www.themoviedb.org/movie/940721",
-      "1381071 = Godzilla Minus Zero (2026) https://www.themoviedb.org/movie/1381071"
-    ]
-  },
-  "Godzilla Minus Zero/Minus Color": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.cineworld.co.uk/films/1000056086-godzilla-minus-zero-minus-color",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Godzilla%20Minus%20Zero/Minus%20Color",
-    "suggestions": [
-      "940721 = Godzilla Minus One (2023) https://www.themoviedb.org/movie/940721",
-      "1381071 = Godzilla Minus Zero (2026) https://www.themoviedb.org/movie/1381071"
-    ]
-  },
-  "Home Alone + Mulled Wine & Festive Cakes": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00017244/home-alone-mulled-wine-festive-cakes",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Home%20Alone%20%2B%20Mulled%20Wine%20%26%20Festive%20Cakes",
-    "suggestions": [
-      "9714 = Home Alone 3 (1997) https://www.themoviedb.org/movie/9714",
-      "772 = Home Alone 2: Lost in New York (1992) https://www.themoviedb.org/movie/772",
-      "654974 = Home Sweet Home Alone (2021) https://www.themoviedb.org/movie/654974"
-    ]
   },
   "It's a Wonderful Life + Mulled Wine & Festive Cake": {
     "tmdb_id": null,
@@ -138,45 +70,38 @@
       "163188 = It's a Wonderful Life (2007) https://www.themoviedb.org/movie/163188"
     ]
   },
-  "Met Opera Encore 2026-27: Samson et Dalila": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018027/met-opera-encore-2026-27-samson-et-dalila",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Met%20Opera%20Encore%202026-27%3A%20Samson%20et%20Dalila",
-    "suggestions": []
-  },
-  "National Theatre Live: The Misanthrope": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018166/national-theatre-live-the-misanthrope",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=National%20Theatre%20Live%3A%20The%20Misanthrope",
-    "suggestions": []
-  },
-  "RBO Cinema Season 2026-27: The Nutcracker": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.odeon.co.uk/films/rbo-cinema-season-2026-27-the-nutcracker/HO00008947/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=RBO%20Cinema%20Season%202026-27%3A%20The%20Nutcracker",
-    "suggestions": []
-  },
-  "RBO Encore 2026-27: The Nutcracker (2025 Encore)": {
-    "tmdb_id": null,
-    "note": "Looks like a live/event screening, so probably no TMDB film",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018060/rbo-encore-2026-27-the-nutcracker-2025-encore",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=RBO%20Encore%202026-27%3A%20The%20Nutcracker",
-    "suggestions": []
-  },
-  "Spider-Man: 'Brand New' Brand New Day": {
+  "KNITFLICKS: Gondola": {
     "tmdb_id": null,
     "note": "",
-    "odeon_link": "https://www.odeon.co.uk/films/spider-man-brand-new-brand-new-day/HO00009885/",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Spider-Man%3A%20%27Brand%20New%27%20Brand%20New%20Day",
+    "odeon_link": "https://lewesdepot.org/film/knitflicks-gondola",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=KNITFLICKS%3A%20Gondola",
     "suggestions": [
-      "969681 = Spider-Man: Brand New Day (2026) https://www.themoviedb.org/movie/969681",
-      "557 = Spider-Man (2002) https://www.themoviedb.org/movie/557",
-      "315635 = Spider-Man: Homecoming (2017) https://www.themoviedb.org/movie/315635",
-      "440275 = Brand New Day (1987) https://www.themoviedb.org/movie/440275",
-      "934539 = Brand New Day (????) https://www.themoviedb.org/movie/934539"
+      "1186679 = Gondola (2024) https://www.themoviedb.org/movie/1186679",
+      "422498 = Gondola (1987) https://www.themoviedb.org/movie/422498",
+      "858070 = La Gondola (1942) https://www.themoviedb.org/movie/858070"
+    ]
+  },
+  "National Theatre Live: Hay Fever": {
+    "tmdb_id": null,
+    "note": "Looks like a live/event screening, so probably no TMDB film",
+    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00018776/national-theatre-live-hay-fever",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=National%20Theatre%20Live%3A%20Hay%20Fever",
+    "suggestions": []
+  },
+  "NT Live: Hay Fever": {
+    "tmdb_id": null,
+    "note": "Looks like a live/event screening, so probably no TMDB film",
+    "odeon_link": "https://www.odeon.co.uk/films/nt-live-hay-fever/HO00009681/",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=NT%20Live%3A%20Hay%20Fever",
+    "suggestions": []
+  },
+  "Santa’s in Town": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://lewesdepot.org/film/santas-in-town",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Santa%E2%80%99s%20in%20Town",
+    "suggestions": [
+      "1507309 = Santa's Back in Town (2024) https://www.themoviedb.org/movie/1507309"
     ]
   },
   "The Debut - Preview": {
@@ -192,22 +117,6 @@
       "1300154 = Preview (2014) https://www.themoviedb.org/movie/1300154"
     ]
   },
-  "The Holdovers + Mulled Wine & Festive Cakes": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/019/HO00018967/the-holdovers-mulled-wine-festive-cakes",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=The%20Holdovers%20%2B%20Mulled%20Wine%20%26%20Festive%20Cakes",
-    "suggestions": [
-      "840430 = The Holdovers (2023) https://www.themoviedb.org/movie/840430"
-    ]
-  },
-  "The Lord of the Rings Trilogy: Extended Editions": {
-    "tmdb_id": null,
-    "note": "",
-    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00013893/the-lord-of-the-rings-trilogy-extended-editions",
-    "tmdb_search": "https://www.themoviedb.org/search/movie?query=The%20Lord%20of%20the%20Rings%20Trilogy%3A%20Extended%20Editions",
-    "suggestions": []
-  },
   "The Muppet Christmas Carol + Mulled Wine & Festive Cakes": {
     "tmdb_id": null,
     "note": "",
@@ -215,6 +124,17 @@
     "tmdb_search": "https://www.themoviedb.org/search/movie?query=The%20Muppet%20Christmas%20Carol%20%2B%20Mulled%20Wine%20%26%20Festive%20Cakes",
     "suggestions": [
       "10437 = The Muppet Christmas Carol (1992) https://www.themoviedb.org/movie/10437"
+    ]
+  },
+  "The Polar Express + PJ Party": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00005434/the-polar-express-pj-party",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=The%20Polar%20Express%20%2B%20PJ%20Party",
+    "suggestions": [
+      "5255 = The Polar Express (2004) https://www.themoviedb.org/movie/5255",
+      "1232941 = The Polar Express 2 (????) https://www.themoviedb.org/movie/1232941",
+      "1319655 = Stale Cheese Studios: The Cheese Cut (2021) https://www.themoviedb.org/movie/1319655"
     ]
   },
   "THE SNOWMAN™ & THE SNOWMAN™ AND THE SNOWDOG": {
@@ -227,6 +147,18 @@
       "372343 = The Snowman (2017) https://www.themoviedb.org/movie/372343",
       "13396 = The Snowman (1982) https://www.themoviedb.org/movie/13396",
       "13675 = Frosty the Snowman (1969) https://www.themoviedb.org/movie/13675"
+    ]
+  },
+  "Werwulf + Robert Eggers Q&A - Live Broadcast": {
+    "tmdb_id": null,
+    "note": "",
+    "odeon_link": "https://www.picturehouses.com/movie-details/008/HO00019091/werwulf-robert-eggers-q-a-live-broadcast",
+    "tmdb_search": "https://www.themoviedb.org/search/movie?query=Werwulf%20%2B%20Robert%20Eggers%20Q%26A%20-%20Live%20Broadcast",
+    "suggestions": [
+      "1421903 = Werwulf (2026) https://www.themoviedb.org/movie/1421903",
+      "266721 = Live Broadcast (1982) https://www.themoviedb.org/movie/266721",
+      "1595438 = Live Broadcast (2025) https://www.themoviedb.org/movie/1595438",
+      "592912 = A Live Broadcast (2018) https://www.themoviedb.org/movie/592912"
     ]
   },
   "CBeebies Panto 2026: Treasure Island": {
